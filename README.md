@@ -54,20 +54,9 @@ book.min_recommended_price  # => 59.5
 
 ## Installation
 
-Add this line to your application's Gemfile:
+ActiveObject is not published as a gem. Copy `active_object.rb` into your project
+and require it (ActiveSupport must be available):
 
 ```ruby
-gem 'active_object'
+require_relative 'active_object'
 ```
-
-And then execute:
-
-```bash
-$ bundle install
-```
-
-Or install it yourself as:
-
-```bash
-$ gem install active_object
-``` 
